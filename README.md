@@ -1,5 +1,4 @@
-  Desenvolvi esse projeto foi desenvolvido usando .Net sendo um aplicativo de console C# que foi desenvolvido da forma simples para praticar a lógica,
-manipulação de listas estáticas e não estática, Enum, TryCat, entre outros. 
+  Desenvolvi esse projeto usando .Net sendo um aplicativo de console C# que foi desenvolvido da forma simples para praticar a lógica, manipulação de listas estáticas e não estática, Enum, TryCat, entre outros. 
 
   Esse projeto foi lancado como desefio pelo programa +Dev2Blu em Blumenau no ano de 2025 com os requisitos de cadastrar um astronauta, criar missão, lançamento e informar 
 se a missão foi um sucesso ou falha, e mostrar a quantidade de lançamentos feito. 
